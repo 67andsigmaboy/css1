@@ -1,0 +1,27 @@
+/* global */
+*{
+    font-size: 30px;
+    font-weight: 500;
+}
+/* External CSS */
+h3{
+    color:darkred;
+}
+/* e;ement selector */
+h4{
+color: red;
+}
+/* class selector */
+.myclass{
+    color:orangered;
+}
+/* id selector */
+#myid{
+    color:blue;
+}
+/*group selector */
+h5,p{
+    color:black;
+}
+
+
